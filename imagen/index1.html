@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css" />
+    <title>El Abominable Hombre de las mieves</title>
+    <script src="sketch-dialog.js"></script>
+</head>
+
+<body>
+    <main class="paper container">
+        <header>
+            <h1 id="titulo">
+                El abominable hombre de las nieves
+            </h1>
+            <h2>Contexto</h2>
+            <p>
+                En esta pagina vas a encontrar el desarrollo de un juego en base a una aventura grafica, al estilo
+                eligue tu propia aventura, desarrollado por dos estudiantes durante la materia de programacion
+                Vas a poder leer sobre los integrantes, el proceso de desarrollo del juego y de la historia, un acceso
+                directo a nuestro juego y un resumen de la historia.
+            </p>
+        </header>
+        <nav class="collapsible-body nav-completa">
+            <a href="#Int">integrantes</a>
+            <a href="#desarrollo">Desarrollo</a>
+            <a href="#Historia">Historia</a>
+            <a href="#Yeti">El ataque del Yeti</a>
+        </nav>
+
+        <section>
+            <article>
+                <h2 id="Int">Integrantes</h2>
+                <div class="row flex-center">
+                    <div class="sm-4 col">
+                        <figure>
+                            <img src="berefoto.png" alt="Integrante Luisana Berenice Massa" width="300" height="400"
+                                class="adaptable">
+                            <figcaption>Luisana Berenice Massa, integrante del equipo</figcaption>
+                        </figure>
+                        <target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.instagram.com/bere_massa/">Instagram personal de la integrante</a>
+                            </target>
+                    </div>
+                    <div class="sm-4 col">
+                        <figure>
+                            <img src="sofifoto.jpeg" alt="Integrante Sofia Lucrecia Paez" width="300" height="400">
+                            <figcaption>Sofia Lucrecia Paez, integrante del equipo</figcaption>
+                        </figure>
+                        <target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.instagram.com/sofia.paezz/">Instagram personal de la integrante</a>
+                            </target>
+                    </div>
+
+                </div>
+                <details>
+                    <summary>
+                        <strong>
+                            Como se conocieron los integrantes
+                        </strong>
+                    </summary>
+                    <p>
+                        Sofia y Luisana se conocieron gracias a otras amigas que tenian en comun al inicio de la
+                        cursada, coincidieron en materias como imagen digital y taller. Al principio no lo
+                        sabian pero a mitad del primer cuatrimestre se dieron cuenta que cursaban juntas en el
+                        mismo horario en programacion, por lo que al llegar el momento de hacer trabajo en grupo
+                        decidieron hacerlpo juntas.
+                    </p>
+                </details>
+                <a href="#titulo"><img src="flecha.png" alt="Flecha hacia arriba" width="50" height="50"
+                        class="botonesvolver"></a>
+
+
+                <h2 id="desarrollo">Desarrollo</h2>
+                <h3>Historia Gráfica</h3>
+                <figure>
+                    <img src="Intro.jpeg" alt="Introducción" width="600" height="400">
+                    <figcaption>Primer imagen de nuestra historia</figcaption>
+                </figure>
+                <blockquote a=container-md cite="https://processing.org/">
+                    "Todo el codigo de este juego fue desarrollado en Processing, un lenguaje de programación y
+                    entorno de desarrollo integrado basado en Java. Processing está diseñado para facilitar la
+                    creación de gráficos y visualizaciones interactivas, lo que lo hace ideal para proyectos
+                    artísticos y creativos como este juego."
+                </blockquote>
+                <p> El primer paso del desarrollo de nuestro juego fue la creacion de un diagrama de flujo que
+                    nos permitiera tener en claro que recorrido iban a poder atravezar los usuarios cuando
+                    estuvieran en la historia.
+                    El segundo paso del proceso caundo ya tuvimos el diagrama y todos los finales listos, fue la
+                    creacion de las imagenes con la ayuda de la IA, tuvimos que ir describiendo pantalla por
+                    pantalla que queriamos que se viera y que texto que contuviera para poder conseguir todas
+                    las necesarias.
+                </p>
+                <figure>
+                    <img src="2.jpeg" alt="Imagen del juego" width="600" height="400">
+                    <figcaption>Una de las imagenes que aparecen en el juego</figcaption>
+                </figure>
+
+                <h3>Codigo</h3>
+                <p>El código tiene arreglos paralelos para definir las escenas, los textos, las imágenes y las
+                    coordenadas, tamaños y destinos de los botones principales y extra, controlados por una
+                    variable de escena actual. Incluye variables para las rutas de archivos multimedia, el
+                    audio, el movimiento de textos y títulos, y arreglos para gestionar partículas de nieve.
+                    Cuenta con las funciones preload y setup para cargar recursos, crear el lienzo, configurar
+                    el volumen e inicializar las partículas. También tiene draw para renderizar fondos,
+                    créditos, cuadros de texto, animaciones y resaltado de botones al pasar el cursor, junto con
+                    mousePressed para activar el audio y cambiar de escena según las áreas clicables, apoyado en
+                    funciones auxiliares para detectar el mouse, dibujar botones y buscar índices de imagen.</p>
+                <h3>Codigo del juego</h3>
+                <p>
+                    El código tiene una variable de estado para controlar las pantallas, variables para las
+                    rutas y colecciones de imágenes y sonidos, y variables para la cadencia de disparo y la
+                    posición vertical de los créditos. Cuenta con preload y setup para cargar el fondo, los
+                    sonidos y las secuencias de sprites, configurar volúmenes, instanciar las entidades
+                    principales y generar los elementos de nieve. Incluye draw para renderizar cada estado,
+                    gestionar la lógica de combate, colisiones y eliminación de proyectiles, y comprobar las
+                    condiciones de fin de partida, junto con funciones para dibujar el menú, las instrucciones,
+                    los créditos y los botones, y mousePressed, mouseOverBoton y keyPressed para manejar clics,
+                    áreas interactivas y disparos. Además, se apoya en clases separadas para el enemigo, la
+                    barra de vida, el jugador, los proyectiles y los copos de nieve.
+                </p>
+                <details>
+                    <summary>
+                        <strong>Capturas del codigo</strong>
+                    </summary>
+
+                    <div class="row">
+                        <div class="col">
+                            <figure>
+                                <img src="tp1.png" alt="Captura de pantalla del código" width="200" height="400">
+                                <figcaption>Captura de codigo historia grafica</figcaption>
+                            </figure>
+                        </div>
+                        <div class="col">
+                            <figure>
+                                <img src="tp2.png" alt="Captura de pantalla del código" width="200" height="400">
+                                <figcaption>Captura del codigo del juego</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </details>
+                <a href="#titulo"><img src="flecha.png" alt="Flecha hacia arriba" width="50" height="50"
+                        class="botonesvolver"></a>
+                </a>
+
+                <h2 id="Yeti">El ataque del Yeti</h2>
+                <h3>Contexto</h3>
+                <p>
+                    ATAQUE DEL YETI es un juego tipo shooter desarrollado con Programación Orientada a Objetos
+                    para la materia de Programación. Se desarrolla en un escenario de cueva con nieve cayendo de
+                    forma continua, música de fondo, sonido del Yeti y animaciones mediante sprites para el
+                    Yeti, los proyectiles y la barra de vida. Al comenzar la partida desde el menú, se abre una
+                    introducción en la que suena el Yeti y este se acerca y crece en escena hasta iniciar el
+                    combate. Durante el enfrentamiento, el jugador se mueve lateralmente y dispara bolas de
+                    nieve contra el Yeti, mientras este se balancea de lado a lado y avanza progresivamente
+                    hacia el fondo de la cueva y hacia el jugador. La partida concluye con la victoria si se
+                    agota la vida del Yeti, o con game over si el Yeti logra alcanzar al jugador o completar su
+                    avance, habilitando en ambos finales el acceso a los créditos.
+                </p>
+                <h3>Sprites utilizados</h3>
+                <div class="row">
+                    <div class="col">
+                        <div>
+                            <img src="barravida.jpeg" alt="Sprite de la barra de vida" width="400" height="600">
+                            <figcaption>Sprite de la barra de vida</figcaption>
+                        </div>
+                        <div>
+                            <img src="yeri.jpeg" alt="Sprite del Yeti" width="400" height="250">
+                            <figcaption>Sprite del Yeti</figcaption>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="bolanieve.jpeg" alt="Sprite del proyectil" width="100" height="100">
+                        <figcaption>Sprite del proyectil</figcaption>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col">
+                        <button class="btn-block" data-sketch="tpfinalparte2/index.html">Acceso al Juego</button>
+                    </div>
+                </div>
+                <a href="#titulo"><img src="flecha.png" alt="Flecha hacia arriba" width="50" height="50"
+                        class="botonesvolver"></a>
+                <H2 id="Historia">Historia aventura grafica</H2>
+                <h3>Resumen de la historia</h3>
+                <p>
+                    La aventura gráfica es una historia interactiva tipo Elige tu propia aventura inspirada en el libro
+                    El abominable hombre de las nieves, de Raymond A. Montgomery, publicado en 1982
+                    El recorrido arranca en el menú de inicio y pasa por una cinemática inicial antes de plantear tres
+                    caminos posibles para empezar la búsqueda. Por un lado, se puede ir hacia la aldea local para hablar
+                    con una bruja en su choza, quien relata la leyenda ancestral del Yeti como un ser sagrado protector
+                    y pide guardar el secreto; según la decisión de mantener o revelar ese secreto, se llega a un final
+                    donde no se halla al científico pero se respeta el pacto, o a otro donde se rompe la leyenda y el
+                    jugador queda perdido en una tormenta mística. Por otro lado, se puede avanzar por un sendero
+                    principal o tomar un atajo rápido que provoca una avalancha y obliga a refugiarse debajo de una
+                    cornisa mientras cae la nieve. Al seguir por la ruta principal se llega a una cueva oculta con
+                    huellas profundas y una bifurcación que lleva a explorar el interior entre huesos y pasos
+                    retumbantes, donde el jugador se encuentra cara a cara con el Yeti, pierde su celular pero logra
+                    rescatar al científico y escapar a salvo, o bien toma otra elección que conduce a revelar el
+                    secreto. Desde los finales se puede avanzar hacia la pantalla de créditos, que resume los datos del
+                    libro y las integrantes y permite volver al menú.
+                </p>
+                <h3>Los Finales</h3>
+                <ol>
+                    <li>
+                        <details>
+                            <summary>Salvar al científico</summary>
+                            <div class="card" style="width: 20rem;">
+                                <img src="salvar.jpeg" alt="Card example image">
+
+                                <div class="card-body">
+                                    <h4 class="card-title">Salvar al científico</h4>
+                                    <h5 class="card-subtitle">primer final</h5>
+                                    <p class="card-text">uno de los finales de la historia, en el que el jugador logra
+                                        rescatar al científico y escapar a salvo de la cueva luego de enfrentarse al
+                                        yeti.
+                                    </p>
+                                </div>
+                            </div>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>Revelar el secreto</summary>
+                            <div class="card" style="width: 20rem;">
+                                <img src="revelar.jpeg" alt="Card example image">
+
+                                <div class="card-body">
+                                    <h4 class="card-title">Revelar el secreto</h4>
+                                    <h5 class="card-subtitle">segundo final</h5>
+                                    <p class="card-text">uno de los finales de la historia, en el que el jugador logra
+                                        revelar el secreto del yeti al no seguir el consejo de la bruja y termina
+                                        perdido en la tormenta.
+                                    </p>
+
+                                </div>
+                            </div>
+
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>Guardar el secreto</summary>
+                            <div class="card" style="width: 20rem;">
+                                <img src="finbruja.jpeg" alt="Card example image">
+
+                                <div class="card-body">
+                                    <h4 class="card-title">Guardar el secreto</h4>
+                                    <h5 class="card-subtitle">tercer final</h5>
+                                    <p class="card-text">uno de los finales de la historia, en el que el jugador logra
+                                        guardar el secreto del yeti y evitar que se rompa la leyenda, respetando el
+                                        pacto con la bruja y el Yeti.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </details>
+                    </li>
+                </ol>
+                <h3>Acceso a la Aventura Grafica</h3>
+                <div class="row">
+                    <div class="col-12 col">
+                        <button class="btn-block" data-sketch="tpfinalparte1/index.html">Acceso a la Aventura Grafica
+                        </button>
+                    </div>
+
+
+
+
+
+
+                    <a href="#titulo"><img src="flecha.png" alt="Flecha hacia arriba" width="50" height="50"
+                            class="botonesvolver"></a>
+
+
+
+
+
+
+
+            </article>
+        </section>
+        <footer>
+            <p> Massa Luisana Berenice. comision 5. 2026
+                Paez Sofia Lucrecia. comision 5. 2026
+            </p>
+        </footer>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+
+</html>
